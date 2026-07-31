@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Persönliches Portfolio von Alex Muster – Webentwicklung und digitales Design.">
+  <title>Alex Muster | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navigation container" aria-label="Hauptnavigation">
+      <a class="logo" href="#start" aria-label="Zur Startseite">AM<span>.</span></a>
+
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span class="sr-only">Menü öffnen</span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#ueber-mich">Über mich</a></li>
+        <li><a href="#faehigkeiten">Fähigkeiten</a></li>
+        <li><a href="#projekte">Projekte</a></li>
+        <li><a class="nav-contact" href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="start">
+      <div class="hero-shape hero-shape-one" aria-hidden="true"></div>
+      <div class="hero-shape hero-shape-two" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">Hallo, ich bin Alex.</p>
+        <h1>Ich gestalte digitale Erlebnisse, die <span>im Kopf bleiben.</span></h1>
+        <p class="hero-text">Ich verbinde durchdachtes Design mit sauberer Entwicklung und verwandle Ideen in moderne, zugängliche Websites.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projekte">Projekte ansehen</a>
+          <a class="button button-secondary" href="#kontakt">Kontakt aufnehmen <span aria-hidden="true">→</span></a>
+        </div>
+        <a class="scroll-hint" href="#ueber-mich" aria-label="Zum Über-mich-Bereich scrollen">
+          <span aria-hidden="true">↓</span> Mehr entdecken
+        </a>
+      </div>
+    </section>
+
+    <section class="section about" id="ueber-mich">
+      <div class="container about-grid">
+        <div>
+          <p class="section-label">01 / Über mich</p>
+          <h2>Neugierig, kreativ und mit Blick fürs Detail.</h2>
+        </div>
+        <div class="about-copy">
+          <p>Ich bin angehende:r Webentwickler:in mit Begeisterung für klare Gestaltung und durchdachte digitale Produkte. Mich motiviert die Idee, aus einer leeren Seite etwas Nützliches und Schönes entstehen zu lassen.</p>
+          <p>Aktuell vertiefe ich meine Kenntnisse in Frontend-Entwicklung und arbeite an Projekten, die meine Fähigkeiten Schritt für Schritt erweitern.</p>
+          <div class="facts" aria-label="Kurze Fakten über mich">
+            <div><strong>3+</strong><span>Projekte</span></div>
+            <div><strong>100%</strong><span>Neugier</span></div>
+            <div><strong>∞</strong><span>Ideen</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills" id="faehigkeiten">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="section-label">02 / Fähigkeiten</p>
+            <h2>Werkzeuge, mit denen ich Ideen umsetze.</h2>
+          </div>
+          <p>Eine wachsende Auswahl an Technologien und Methoden für moderne Webprojekte.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <span class="skill-number">01</span>
+            <h3>Frontend</h3>
+            <p>Semantische, responsive und zugängliche Benutzeroberflächen.</p>
+            <ul class="tag-list" aria-label="Frontend-Fähigkeiten">
+              <li>HTML5</li><li>CSS3</li><li>JavaScript</li>
+            </ul>
+          </article>
+          <article class="skill-card featured">
+            <span class="skill-number">02</span>
+            <h3>Design</h3>
+            <p>Klare visuelle Konzepte mit Fokus auf Menschen und Inhalte.</p>
+            <ul class="tag-list" aria-label="Design-Fähigkeiten">
+              <li>UI Design</li><li>Prototyping</li><li>Responsive</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <span class="skill-number">03</span>
+            <h3>Arbeitsweise</h3>
+            <p>Strukturiert vom ersten Gedanken bis zur fertigen Lösung.</p>
+            <ul class="tag-list" aria-label="Methodische Fähigkeiten">
+              <li>Git</li><li>Recherche</li><li>Testing</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects" id="projekte">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="section-label">03 / Projekte</p>
+            <h2>Eine Auswahl meiner Arbeiten.</h2>
+          </div>
+          <p>Beispielprojekte, die später durch deine echten Arbeiten ersetzt werden können.</p>
+        </div>
+
+        <div class="project-list">
+          <article class="project-card project-violet">
+            <div class="project-visual" aria-hidden="true">
+              <span class="mockup-window"><i></i><i></i><i></i></span>
+              <span class="mockup-circle"></span>
+            </div>
+            <div class="project-content">
+              <p class="project-index">Projekt 01</p>
+              <h3>Studio Nova</h3>
+              <p>Eine moderne Landingpage für ein fiktives Kreativstudio mit klarem Fokus auf Markenwirkung und Anfragen.</p>
+              <ul class="tag-list"><li>Webdesign</li><li>HTML & CSS</li></ul>
+              <a href="#kontakt">Projekt entdecken <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card project-mint">
+            <div class="project-visual" aria-hidden="true">
+              <span class="mockup-phone"><i></i><b></b><b></b><b></b></span>
+              <span class="mockup-leaf"></span>
+            </div>
+            <div class="project-content">
+              <p class="project-index">Projekt 02</p>
+              <h3>Plant Pal</h3>
+              <p>Ein freundliches Interface für eine Pflanzen-App, die Pflegehinweise einfach und übersichtlich vermittelt.</p>
+              <ul class="tag-list"><li>UI Design</li><li>JavaScript</li></ul>
+              <a href="#kontakt">Projekt entdecken <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card project-orange">
+            <div class="project-visual" aria-hidden="true">
+              <span class="mockup-poster">AB<br><em>12</em></span>
+              <span class="mockup-star">✦</span>
+            </div>
+            <div class="project-content">
+              <p class="project-index">Projekt 03</p>
+              <h3>Kulturraum</h3>
+              <p>Ein digitales Programm für einen Kulturort, das Veranstaltungen lebendig und zugänglich präsentiert.</p>
+              <ul class="tag-list"><li>Konzept</li><li>Frontend</li></ul>
+              <a href="#kontakt">Projekt entdecken <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="kontakt">
+      <div class="container contact-inner">
+        <p class="section-label">04 / Kontakt</p>
+        <h2>Lass uns gemeinsam etwas <span>Gutes</span> gestalten.</h2>
+        <p>Du hast eine Idee, ein Projekt oder möchtest einfach Hallo sagen? Ich freue mich, von dir zu hören.</p>
+        <a class="button button-light" href="mailto:hallo@beispiel.de">hallo@beispiel.de <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="logo footer-logo" href="#start">AM<span>.</span></a>
+      <p>© <span id="current-year">2026</span> Alex Muster. Mit Neugier gestaltet.</p>
+      <a href="#start">Nach oben <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
